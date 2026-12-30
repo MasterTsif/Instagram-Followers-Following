@@ -1,0 +1,134 @@
+{
+  "relationships_following": [
+    {
+      "title": "amber.frames",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/amber.frames",
+          "value": "amber.frames",
+          "timestamp": 1700000000
+        }
+      ]
+    },
+    {
+      "title": "bluepixel_42",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/bluepixel_42",
+          "value": "bluepixel_42",
+          "timestamp": 1700000002
+        }
+      ]
+    },
+    {
+      "title": "cedar.notes",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/cedar.notes",
+          "value": "cedar.notes",
+          "timestamp": 1700000003
+        }
+      ]
+    },
+    {
+      "title": "cloud_analog",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/cloud_analog",
+          "value": "cloud_analog",
+          "timestamp": 1700000004
+        }
+      ]
+    },
+    {
+      "title": "echo_studio",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/echo_studio",
+          "value": "echo_studio",
+          "timestamp": 1700000006
+        }
+      ]
+    },
+    {
+      "title": "fern.codes",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/fern.codes",
+          "value": "fern.codes",
+          "timestamp": 1700000007
+        }
+      ]
+    },
+    {
+      "title": "flux_lens",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/flux_lens",
+          "value": "flux_lens",
+          "timestamp": 1700000008
+        }
+      ]
+    },
+    {
+      "title": "iris.mosaic",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/iris.mosaic",
+          "value": "iris.mosaic",
+          "timestamp": 1700000010
+        }
+      ]
+    },
+    {
+      "title": "jade_skyline",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/jade_skyline",
+          "value": "jade_skyline",
+          "timestamp": 1700000011
+        }
+      ]
+    },
+    {
+      "title": "kai.onfilm",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/kai.onfilm",
+          "value": "kai.onfilm",
+          "timestamp": 1700000012
+        }
+      ]
+    },
+    {
+      "title": "maple.wav",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/maple.wav",
+          "value": "maple.wav",
+          "timestamp": 1700000014
+        }
+      ]
+    },
+    {
+      "title": "neon.harbor",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/neon.harbor",
+          "value": "neon.harbor",
+          "timestamp": 1700000015
+        }
+      ]
+    },
+    {
+      "title": "orbit_daily",
+      "string_list_data": [
+        {
+          "href": "https://example.invalid/orbit_daily",
+          "value": "orbit_daily",
+          "timestamp": 1700000016
+        }
+      ]
+    }
+  ]
+}
